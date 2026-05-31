@@ -1,0 +1,6 @@
+{
+  "name": "Community Forum & Real-Time Chat",
+  "description": "Production-grade Community Discussion Forum with Real-Time Chat, styled like Discord, Reddit, Slack, and Notion combined.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
